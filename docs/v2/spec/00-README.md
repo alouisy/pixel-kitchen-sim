@@ -189,7 +189,7 @@ A ticket is done when **all** of these hold:
 
 ## 10. Commit, branch and PR conventions
 
-- **Branch:** work on the branch you were given. If none: `claude/<ticket-id>-<slug>`. Never commit to the default branch directly, never force-push, never rewrite history.
+- **Branch:** work on the branch you were given. If none: branch from `v2` as `v2/<ticket-id>-<slug>`, and open PRs against `v2`, never `main` (`docs/v2/BRANCHING.md`). Never commit to `main` or `v2` directly, never force-push, never rewrite history.
 - **Commit message:** `area: imperative summary` in 72 chars or fewer. Areas: `sim`, `content`, `render`, `client`, `shared`, `net`, `records`, `backend`, `levels`, `tests`, `docs`, `build`. Optional body explains why. Reference the ticket id in the body (`Ticket: T-042`).
 - **One logical change per commit.** A new level is several commits (content, sim hook, diorama, strings, tests), not one.
 - **Do not commit** generated files (`dist/`, `node_modules/`, `*.tsbuildinfo`, `dist-types/`), screenshots other than those the spec asks to keep (`v2/docs/p2/` and `v2/docs/shots/`), or secrets.

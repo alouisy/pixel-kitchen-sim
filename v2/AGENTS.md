@@ -16,7 +16,7 @@ You have no memory of past sessions. Everything you need is in the spec.
 5. **Content is data.** Levels, recipes, items and stations live in `packages/content/src/data/rush/` as JSON with zod schemas. Do not branch on a level id in sim code.
 6. **Never break** the Mossback demo (`?mode=giant`, `apps/client/src/mossback.ts`, `sim/src/{kitchen,food,world}`) or any level that already works. Add or extend tests for what you touch.
 7. **`pnpm check` must be green before you finish** (typecheck + lint + test + content validate). Do not disable a rule or skip a test to get green.
-8. **Small commits**, one logical change each, message `area: summary` (e.g. `sim: add throw verb`). Do not push to the default branch. Do not commit unrelated files.
+8. **Small commits**, one logical change each, message `area: summary` (e.g. `sim: add throw verb`). Branch from `v2` as `v2/<ticket-id>-<slug>` and open PRs against `v2`, never `main` (see `docs/v2/BRANCHING.md`). Never edit V1 files outside `v2/` and `docs/v2/`. Do not commit unrelated files.
 9. Do not add a dependency unless the spec or the ticket says so.
 10. No `TODO` left silently: if you cut scope, say so in your final report.
 
